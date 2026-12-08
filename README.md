@@ -1,65 +1,29 @@
-markdown
-
-<!-- ██╗  ██╗███████╗███╗   ██╗██████╗ ██╗ ██████╗ ██╗   ██╗███████╗
-   ██║  ██║██╔════╝████╗  ██║██╔══██╗██║██╔═══██╗██║   ██║██╔════╝
-   ███████║█████╗  ██╔██╗ ██║██████╔╝██║██║   ██║██║   ██║█████╗
-   ██╔══██║██╔══╝  ██║╚██╗██║██╔══██╗██║██║▄▄ ██║██║   ██║██╔══╝
-   ██║  ██║███████╗██║ ╚████║██║  ██║██║╚██████╔╝╚██████╔╝███████╗
-   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝ ╚══▀▀═╝  ╚═════╝ ╚══════╝ -->
-
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║  > INICIALIZANDO SISTEMA...                                      ║
-║  > CARREGANDO PERFIL DO DESENVOLVEDOR...                         ║
-║  > LOADING: Henrique Martins ████████████████████ 100%           ║
-║  > STATUS: ONLINE ◉                                              ║
-╚══════════════════════════════════════════════════════════════════╝
-```
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0a,50:0d2137,100:0a192f&height=280&section=header&text=HENRIQUE.MARTINS&fontSize=42&fontAlignY=38&animation=fadeIn&fontColor=00d4ff&desc=__%3E%20Desenvolvedor%20Front-End%20%7C%20Caxias%20do%20Sul%20-%20RS&descSize=16&descAlignY=58&descColor=7fdbff" width="100%" />
 
 </div>
 
-<div align="center">
+## Olá, eu sou o Henrique 👋
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0a,50:0d2137,100:0a192f&height=280&section=header&text=HENRIQUE.MARTINS&fontSize=42&fontAlignY=38&animation=fadeIn&fontColor=00d4ff&desc=__%3E%20Desenvolvedor%20Front-End%20em%20Forma%C3%A7%C3%A3o%20%7C%20Estudante%20de%20ADS%20%7C%20Artesão%20Digital&descSize=16&descAlignY=58&descColor=7fdbff" width="100%" />
+Desenvolvedor front-end em início de carreira, em Caxias do Sul (RS). Estudante de Análise e Desenvolvimento de Sistemas, focado em HTML, CSS, JavaScript e UX/UI — transformando ideias em sites rápidos e bonitos para pequenos negócios.
 
-</div>
+- 🌴 Natural de Belém do Pará, morando no Rio Grande do Sul
+- 🚀 Primeiro projeto real com cliente: o site da Trip Burguer
+- 🎯 Em busca dos primeiros clientes como desenvolvedor front-end
 
----
+## Projetos em destaque
 
-<div align="center">
+| Projeto | O que é | Link |
+|:--------|:--------|:-----|
+| **Trip Burguer** | Site real de hamburgueria delivery, com cardápio e pagamento via Pix | [tripburguer.com.br](https://www.tripburguer.com.br) |
+| **Portfólio** | Meu site pessoal, com meus projetos e contato | [henriquemartinsdev.com.br](https://henriquemartinsdev.com.br) |
+| **Loja Perfect World** | Vitrine white-label para vender moedas e itens de Perfect World | [Repositório](https://github.com/Henrique-Martinss/loja-perfect-world) (privado) |
+| **Calculadora PW** | Calculadora de economia para Perfect World (kk/bi ⇄ R$) | [Repositório](https://github.com/Henrique-Martinss/calculadora-pw) |
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&multiline=true&width=700&height=100&lines=%3E+Construindo+o+futuro%2C+um+commit+de+cada+vez...;%3E+Transformando+caf%C3%A9+em+interfaces+bonitas...;%3E+De+Bel%C3%A9m+%F0%9F%8C%B4+para+o+universo+digital+%F0%9F%9A%80)](https://git.io/typing-svg)
+Os demais repositórios aqui são projetos de estudo — páginas completas que fiz para praticar e aprender.
 
-</div>
-
----
-
-## `> quem-sou-eu`
-
-```bash
-$ cat /dev/henrique/perfil.json
-```
-
-```json
-{
-  "nome"         : "Henrique Martins",
-  "cargo"        : "Desenvolvedor Front-End em Formação",
-  "curso"        : "Análise e Desenvolvimento de Sistemas",
-  "origem"       : "Belém do Pará 🌴",
-  "base-atual"   : "Rio Grande do Sul 🧉",
-  "status"       : "🟢 ONLINE — construindo meu portfólio",
-  "missão"       : "Transformar problemas complexos em interfaces simples e bonitas",
-  "foco"         : ["HTML", "CSS", "JavaScript", "UX/UI"],
-  "superpoder"   : "Fazer interfaces que parecem ter vida própria",
-  "xícaras-café" : "∞"
-}
-```
-
----
-
-## `> ls ./habilidades`
+## Tecnologias
 
 <div align="center">
 
@@ -74,9 +38,7 @@ $ cat /dev/henrique/perfil.json
 
 </div>
 
----
-
-## `> ping github.com --estatisticas`
+## Estatísticas
 
 <div align="center">
 
@@ -92,30 +54,7 @@ $ cat /dev/henrique/perfil.json
 
 </div>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Henrique-Martinss&bg_color=0D1117&color=00d4ff&line=00d4ff&point=ff6b35&area=true&hide_border=true&area_color=0d2137&custom_title=Grafico%20de%20Atividade" alt="Gráfico de Atividade" />
-
-</div>
-
----
-
-## `> ps aux | grep ./projetos`
-
-```
-PID    NOME                         STATUS          TECNOLOGIAS
-────   ──────────────────────────   ─────────────   ──────────────────────
-001    Website de Portfólio         [CONSTRUINDO]   HTML · CSS · JS
-002    Biblioteca de Componentes    [PLANEJADO]     HTML · CSS
-003    Landing Pages                [ATIVO]         HTML · CSS · JS
-...    ...                          ...             ...
-```
-
-> `// Mais projetos chegando... fique de olho.`
-
----
-
-## `> traceroute ./carreira`
+## Para onde estou indo
 
 ```
 traceroute para DESENVOLVEDOR_SENIOR, máx 30 saltos
@@ -127,52 +66,23 @@ traceroute para DESENVOLVEDOR_SENIOR, máx 30 saltos
  5  [∞]        Líder Técnico / Arquiteto          ░░░░░░░░░░  PENDENTE
 ```
 
----
-
-## `> curl -X GET ./contato`
+## Contato
 
 <div align="center">
 
+[![Portfólio](https://img.shields.io/badge/Portfólio-FAF6EF?style=for-the-badge&logo=google-chrome&logoColor=222222)](https://henriquemartinsdev.com.br)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/henriquemartinsdev)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5554991808212)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:henriquesantos0493@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henrique-martins0493)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Henrique-Martinss)
 
-```
-> Conexão estabelecida. Aguardando aperto de mão... ◉
-> Fique à vontade para entrar em contato. Colaboração = evolução.
-```
-
-</div>
-
----
-
-## `> fortune --dev`
-
-<div align="center">
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                                                                 │
-│   "A melhor forma de prever o futuro é inventá-lo."            │
-│                                              — Alan Kay         │
-│                                                                 │
-│   > Cada linha de código é um passo em direção a esse futuro.  │
-│   > Executando: henrique --modo=potência-total --sem-limites    │
-│                                                                 │
-└─────────────────────────────────────────────────────────────────┘
-```
-
 </div>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,100:0d2137&height=120&section=footer&text=FIM%20%2F%2F%20Nos%20vemos%20no%20pr%C3%B3ximo%20commit&fontSize=18&fontColor=00d4ff&animation=fadeIn&fontAlignY=65" width="100%" />
-
-</div>
-
-<div align="center">
-
-![Visualizações do Perfil](https://komarev.com/ghpvc/?username=Henrique-Martinss&color=00d4ff&style=for-the-badge&label=VISUALIZAÇÕES+DO+PERFIL)
+> *"A melhor forma de prever o futuro é inventá-lo."* — Alan Kay
 
 </div>
